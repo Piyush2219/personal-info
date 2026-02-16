@@ -47,5 +47,5 @@ Hey there! Welcome to my corner of GitHub! Here's a quick snapshot about me:
 |---------------------|----------------------------------------------|-----------|
 | **Malware Threat Detection System**  | A tool used to detect the malware from files, url and applications. | [Link](https://github.com/Piyush2219/Next-Gen-Malware-Detection) |
 | **Personal Portfolio**  | User friendly and responsive personal portfolio.       | [Link]() |
-| **Kisan>.Ji**  | A platform that helps farmers before, during and after the farming.       | [Link](https://github.com/Piyush2219/Kisan.JI) |
+| **Kisan.Ji**  | A platform that helps farmers before, during and after the farming.       | [Link](https://github.com/Piyush2219/Kisan.JI) |
 | **UniGit– OS-Enhanced Version Control System**  | Developed a Git-inspired version control system in C++ with multithreaded staging, SHA256-based storage, zlib compression, and thread-safe checkout.       | [Link](https://github.com/Piyush2219/Unigit-main_prj) |
