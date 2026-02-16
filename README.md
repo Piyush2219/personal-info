@@ -36,6 +36,7 @@ Hey there! Welcome to my corner of GitHub! Here's a quick snapshot about me:
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
   <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" height="60" alt="xcode logo" />
 </div>
 
 ---
